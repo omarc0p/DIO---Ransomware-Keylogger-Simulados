@@ -8,7 +8,7 @@ O keylogger usa duas estratégias de captura de teclado: a biblioteca **pynput**
 
 ## Ransomware: ransoware.py e descriptografar.py
 
-Pasta: `~/Curso DIO/Malware`
+Pasta: `~/CAMINHO/Malware`
 
 A ideia é reproduzir o comportamento de um **ransomware**: o `ransoware.py` "sequestra" os arquivos de uma pasta (`test_files/`) criptografando-os com a biblioteca `cryptography` (algoritmo Fernet) e deixando uma mensagem de resgate; o `descriptografar.py` usa a chave gerada (`chave.key`) para devolver tudo ao normal.
 
@@ -26,7 +26,7 @@ Funções:
 ### 2. Executando o ransomware
 input
 ```bash
-cd ~/Curso\ DIO/Malware
+cd ~/CAMINHO/Malware
 python3 ransoware.py
 ```
 observado:
@@ -74,7 +74,7 @@ id
 ```
 observado (sem o grupo `input`, o evdev não consegue ler `/dev/input`):
 ```text
-gid=1000(marco) groups=1000(marco),4(adm),27(sudo),...,994(input)
+gid=1000(usuário) groups=1000(usuário),4(adm),27(sudo),...,994(input)
 ```
 
 ### 2. Adicionar o usuário ao grupo `input` (feito uma única vez)
@@ -89,7 +89,7 @@ sudo usermod -aG input $USER
 ### 1. Como executar
 input
 ```bash
-cd ~/Curso\ DIO/Keylogger
+cd ~/CAMINHO/Keylogger
 python3 keylogger.py
 ```
 observado (modo evdev, com o grupo `input` ativo):
@@ -147,7 +147,7 @@ SENHA_EMAIL   = "jbsk wwmr vurq eogg"
 ### 2. Como executar
 input
 ```bash
-cd ~/Curso\ DIO/Keylogger
+cd ~/CAMINHO/Keylogger
 python3 keylogger_email.py
 ```
 observado (ao enviar com sucesso):
