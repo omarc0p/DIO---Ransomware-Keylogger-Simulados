@@ -1,9 +1,6 @@
 # DIO---Ransomware-Keylogger-Simulados
 Esse é um projeto exigido pela plataforma da DIO que envolve criar um Ransomware e um Kaylogger que envie os dados registrados por email, ambos feitos a fim de aprendizado
 
-# DIO---Keylogger-e-Ransomware
-Projeto do Curso da DIO em duas partes:
-
 - **Malware** (`Malware/ransoware.py` + `Malware/descriptografar.py`): simulação de ransomware — criptografa os arquivos de uma pasta com a biblioteca `cryptography` (Fernet), escreve uma "mensagem de resgate" e, com a chave certa, descriptografa tudo de volta
 - **Keylogger** (`Keylogger/keylogger.py` + `Keylogger/keylogger_email.py`): registra as teclas digitadas em qualquer janela do sistema, grava em um arquivo de texto (`keylog.txt`) e, na variante com e-mail, envia o texto acumulado por SMTP (Gmail) a cada 60 segundos
 
