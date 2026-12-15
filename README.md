@@ -137,9 +137,9 @@ Ola mundo! teste de keylogger [Key.backspace][Key.backspace]
 ### 1. Configuração
 No topo do arquivo:
 ```python
-EMAIL_ORIGEM  = "okeyloggertest@gmail.com"
-EMAIL_DESTINO = "okeyloggertest@gmail.com"
-SENHA_EMAIL   = "jbsk wwmr vurq eogg"
+EMAIL_ORIGEM  = "exemplo@gmail.com"
+EMAIL_DESTINO = "exemplo@gmail.com"
+SENHA_EMAIL   = "xxxx xxxx xxxx xxxx"
 ```
 - a senha **não é a senha normal da conta**: é a "senha de app" do Gmail (16 letras em 4 grupos), gerada em *myaccount.google.com → Segurança → Senhas de aplicativos*
 - o Gmail exige senha de app para envio por SMTP
