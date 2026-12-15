@@ -174,14 +174,8 @@ Erro ao enviar email: <motivo>
 - o texto digitado só vai por e-mail no **próximo ciclo**: para mudar o intervalo, alterar o `60` em `Timer(60, enviar_email)`
 - este script usa **pynput** (X11); se algumas letras faltarem nos e-mails (janelas Wayland), dá para adaptá-lo para o modo evdev do `keylogger.py`
 
-## Resumo rápido
+## Remidiação e Concientização
 
-| ação | ransoware.py / descriptografar.py | keylogger.py | keylogger_email.py |
-|---|---|---|---|
-| pasta | `Malware/` | `Keylogger/` | `Keylogger/` |
-| executar | `python3 ransoware.py` depois `python3 descriptografar.py` | `python3 keylogger.py` | `python3 keylogger_email.py` |
-| parar | termina sozinho | Ctrl+C ou Esc | Ctrl+C ou Esc |
-| resultado | `test_files/` criptografado + `mensagem_resgate.txt`; depois restaurado | `keylog.txt` | e-mail a cada 60s |
-| requisito | `pip install cryptography` | grupo `input` (evdev) | conta Gmail com senha de app |
+Para proteger dispositivos e dados contra ameaças como ransomwares e keyloggers, é essencial adotar uma postura preventiva baseada em múltiplas camadas de segurança. O primeiro passo consiste em manter o sistema operacional, os navegadores e todos os programas constantemente atualizados, garantindo que falhas de segurança conhecidas sejam corrigidas antes que invasores possam explorá-las. Em paralelo, a utilização de soluções antivírus e antimalware confiáveis, com proteção em tempo real e monitoramento comportamental ativados, ajuda a detectar e bloquear tanto o sequestro de arquivos característico dos ransomwares quanto a captura silenciosa de digitação realizada pelos keyloggers. A conscientização do usuário também desempenha um papel decisivo, exigindo cautela redobrada ao abrir anexos de e-mails desconhecidos, clicar em links suspeitos ou baixar softwares de fontes não oficiais, que são os principais vetores de infecção. Para mitigar especificamente o impacto dos ransomwares, a realização regular de backups seguindo a regra 3-2-1 — mantendo cópias em locais distintos e ao menos uma desconectada da rede — assegura a recuperação das informações sem a necessidade de ceder a extorsões. Já contra os keyloggers, recomenda-se o uso de gerenciadores de senhas com preenchimento automático, autenticação de dois fatores (2FA) e teclados virtuais para operações sensíveis, reduzindo a exposição das credenciais digitadas no teclado físico. Por fim, aplicar o princípio do menor privilégio nas contas de usuário impede que códigos maliciosos obtenham permissões administrativas para comprometer todo o sistema.
 
 Fim do Projeto
